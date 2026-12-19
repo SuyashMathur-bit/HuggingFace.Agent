@@ -1,19 +1,43 @@
-<!doctype html>
-<html>
-	<head>
-		<meta charset="utf-8" />
-		<meta name="viewport" content="width=device-width" />
-		<title>My static Space</title>
-		<link rel="stylesheet" href="style.css" />
-	</head>
-	<body>
-		<div class="card">
-			<h1>Welcome to your static Space!</h1>
-			<p>You can modify this app directly by editing <i>index.html</i> in the Files and versions tab.</p>
-			<p>
-				Also don't forget to check the
-				<a href="https://huggingface.co/docs/hub/spaces" target="_blank">Spaces documentation</a>.
-			</p>
-		</div>
-	</body>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GAIA Level 1 Agent</title>
+  <style>
+    body {
+      font-family: system-ui, -apple-system, sans-serif;
+      max-width: 720px;
+      margin: 48px auto;
+      padding: 0 20px;
+      line-height: 1.6;
+      color: #1f2937;
+    }
+    .card {
+      border: 1px solid #e5e7eb;
+      border-radius: 12px;
+      padding: 24px;
+      background: #f9fafb;
+    }
+    code {
+      background: #e5e7eb;
+      padding: 2px 6px;
+      border-radius: 4px;
+      font-size: 0.95em;
+    }
+    ul { padding-left: 20px; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>GAIA Level 1 Agent</h1>
+    <p>My Hugging Face Agents Course (Unit 4) final assignment agent, executed on Google Colab T4 GPU.</p>
+    <ul>
+      <li><strong>Model:</strong> Local Qwen (<code>qwen2.5:7b</code>) via Ollama (<code>ChatOllama</code>)</li>
+      <li><strong>Tools:</strong> <code>web_search</code> (DuckDuckGo) and <code>rag_search</code> (LlamaIndex)</li>
+      <li><strong>Framework:</strong> LangGraph (<code>StateGraph</code>, <code>ToolNode</code>, <code>tools_condition</code>)</li>
+    </ul>
+    <p>View the full source code in the <strong>Files</strong> tab (<code>agent.py</code> and <code>GAIA_Agent_Completed.ipynb</code>).</p>
+  </div>
+</body>
 </html>
